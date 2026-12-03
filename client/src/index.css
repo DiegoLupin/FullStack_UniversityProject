@@ -1,0 +1,7 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;/* letras más suaves en Chrome/Safari */
+    -moz-osx-font-smoothing: grayscale; /* letras más suaves en Firefox */
+}
+ 
