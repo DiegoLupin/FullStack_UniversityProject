@@ -22,3 +22,10 @@ Thumbs.db
 
 # Configuración local de editores
 .vscode/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Archivos del sistema Windows
+Desktop.ini
